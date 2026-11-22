@@ -1,5 +1,5 @@
 {
-    "version": "0.26.0",
+    "version": "0.27.0",
     "description": "NSClient++ (NSCP) - simple, secure and powerful monitoring agent for Windows.",
     "homepage": "https://nsclient.org/",
     "license": "GPL-2.0-or-later",
@@ -17,12 +17,12 @@
     ],
     "architecture": {
         "64bit": {
-            "url": "https://github.com/mickem/nscp/releases/download/0.26.0/NSCP-0.26.0-x64.zip",
-            "hash": "B9BFAE3C254B9DD8700BA0F4A04BF4134B33A91FF4FCF82EB6E4E2E79F707DE5"
+            "url": "https://github.com/mickem/nscp/releases/download/0.27.0/NSCP-0.27.0-x64.zip",
+            "hash": "FB161FC3F20F98E31690E0CFDB0F7456A994DC0A9837E7757B9F099B92E0FBDC"
         },
         "32bit": {
-            "url": "https://github.com/mickem/nscp/releases/download/0.26.0/NSCP-0.26.0-Win32.zip",
-            "hash": "0A57A77708C8C7096A77398E10D7F0BC2A108A2F207F6CCED86F9367EE272423"
+            "url": "https://github.com/mickem/nscp/releases/download/0.27.0/NSCP-0.27.0-Win32.zip",
+            "hash": "3D4DFC91D0CAEADB184A397227150B3905E19D8D4202CAE407BC9BCB4E3C0AFE"
         }
     },
     "bin": [
